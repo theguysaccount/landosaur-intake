@@ -1,0 +1,91 @@
+{
+  "firecrawl": "firecrawl-local 0.1.1",
+  "checked_at": "2026-12-02T23:06:18.934590+00:00",
+  "native": {
+    "seconds": 12.979419542003598,
+    "sources": {
+      "hoke": {
+        "seconds": 1.6776108749982086,
+        "county_requests": 2,
+        "html_pages_extracted": 0,
+        "rows": 6,
+        "upstream_total": 6,
+        "result_digest": "960dde46064c0942966bcc5f777a9ebc1b69e432aaa10ee45c215684a65529d2"
+      },
+      "athens": {
+        "seconds": 12.978567541998927,
+        "county_requests": 13,
+        "html_pages_extracted": 0,
+        "rows": 10,
+        "upstream_total": 10,
+        "result_digest": "7fb4950dcaf15ee4b9479afe7e21aa4db0379e191a6eb035408d5d7b513831f0"
+      },
+      "muskegon": {
+        "seconds": 2.9904909589968156,
+        "county_requests": 4,
+        "html_pages_extracted": 0,
+        "rows": 280,
+        "upstream_total": 280,
+        "result_digest": "d4618fc78f95e6dc3e11e81d19113ec0041f8b02b92cba86bbadcbf5c8ca46d4"
+      },
+      "luzerne": {
+        "seconds": 6.680564708003658,
+        "county_requests": 8,
+        "html_pages_extracted": 0,
+        "rows": 398,
+        "upstream_total": 480,
+        "result_digest": "97b60a678a0ab76d82cfa05cf911874e46dbcf31a4f00122c7b3678bae845bcf"
+      }
+    }
+  },
+  "firecrawl_assisted": {
+    "seconds": 17.41014974999416,
+    "sources": {
+      "hoke": {
+        "seconds": 1.6091739590046927,
+        "county_requests": 2,
+        "html_pages_extracted": 1,
+        "rows": 6,
+        "upstream_total": 6,
+        "result_digest": "960dde46064c0942966bcc5f777a9ebc1b69e432aaa10ee45c215684a65529d2"
+      },
+      "athens": {
+        "seconds": 17.40925150000112,
+        "county_requests": 18,
+        "html_pages_extracted": 2,
+        "rows": 10,
+        "upstream_total": 15,
+        "result_digest": "7fb4950dcaf15ee4b9479afe7e21aa4db0379e191a6eb035408d5d7b513831f0"
+      },
+      "muskegon": {
+        "seconds": 2.8933572089954396,
+        "county_requests": 4,
+        "html_pages_extracted": 1,
+        "rows": 280,
+        "upstream_total": 280,
+        "result_digest": "d4618fc78f95e6dc3e11e81d19113ec0041f8b02b92cba86bbadcbf5c8ca46d4"
+      },
+      "luzerne": {
+        "seconds": 6.694831332999456,
+        "county_requests": 8,
+        "html_pages_extracted": 1,
+        "rows": 398,
+        "upstream_total": 480,
+        "result_digest": "97b60a678a0ab76d82cfa05cf911874e46dbcf31a4f00122c7b3678bae845bcf"
+      }
+    }
+  },
+  "firecrawl_startup_seconds": 0.0340203330051736,
+  "live_result_parity": {
+    "hoke": true,
+    "athens": true,
+    "muskegon": true,
+    "luzerne": true
+  },
+  "saved_response_comparison": {
+    "runs": 5,
+    "native_median_seconds": 0.3151680410010158,
+    "assisted_median_seconds": 0.31541641700459877,
+    "same_results": true
+  }
+}
