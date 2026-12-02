@@ -2,6 +2,8 @@
 
 Read official county land catalogs, match offers to the parcel evidence available from each agency, and measure the whole intake. This MIT-licensed kit comes from the intake behind [Landosaur](https://landosaur.com/).
 
+For county watchlists, listing activity, private feeds and CSV exports, see [Landosaur Verified Updates](https://landosaur.com/verified-updates/).
+
 The four examples cover Hoke County surplus bids, Athens County Land Bank offers, Muskegon County residential vacant-land reports, and the Luzerne County tax repository. The fetcher checks robots.txt before agency content and after content redirects, spaces requests by origin, and stops when a site's robots rules cannot be read. Follow each publisher's terms when reusing its information.
 
 ## Run an intake
